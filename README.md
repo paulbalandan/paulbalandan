@@ -13,19 +13,21 @@ knowledge, I am continuously learning. The rest is history.
 
 ### 👷 Check out what I'm currently working on
 
-- **[CodeIgniter/phpstan-codeigniter](https://github.com/CodeIgniter/phpstan-codeigniter)** - CodeIgniter extensions and rules for PHPStan (*today*)
 - **[codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4)** - Open Source PHP Framework (originally from EllisLab) (*today*)
 - **[codeigniter4/userguide](https://github.com/codeigniter4/userguide)** - CodeIgniter 4 User Guide (*today*)
 - **[NexusPHP/assert](https://github.com/NexusPHP/assert)** - Chainable type-safety assertions library. (*today*)
+- **[CodeIgniter/phpstan-codeigniter](https://github.com/CodeIgniter/phpstan-codeigniter)** - CodeIgniter extensions and rules for PHPStan (*today*)
 - **[NexusPHP/mcp-core](https://github.com/NexusPHP/mcp-core)** - [READ ONLY] Subtree split of the Nexus MCP SDK: Core (*2 days ago*)
-- **[NexusPHP/mcp-server](https://github.com/NexusPHP/mcp-server)** - [READ ONLY] Subtree split of the Nexus MCP SDK: Server (*2 days ago*)
-- **[NexusPHP/tachycardia](https://github.com/NexusPHP/tachycardia)** - :runner: Detects slow running tests in your PHPUnit-driven test suites. (*2 days ago*)
 - **[NexusPHP/mcp](https://github.com/NexusPHP/mcp)** - PHP SDK for the MCP specification (*2 days ago*)
+- **[NexusPHP/tachycardia](https://github.com/NexusPHP/tachycardia)** - :runner: Detects slow running tests in your PHPUnit-driven test suites. (*2 days ago*)
+- **[NexusPHP/mcp-server](https://github.com/NexusPHP/mcp-server)** - [READ ONLY] Subtree split of the Nexus MCP SDK: Server (*2 days ago*)
 - **[codeigniter4/shield](https://github.com/codeigniter4/shield)** - Authentication and Authorization for CodeIgniter 4 (*1 week ago*)
 - **[NexusPHP/mcp-extensions](https://github.com/NexusPHP/mcp-extensions)** - [READ ONLY] Subtree split of the Nexus MCP SDK: Extensions (*2 weeks ago*)
 
 ### 🔭 Latest releases I've contributed to
 
+- **[codeigniter4/userguide](https://github.com/codeigniter4/userguide)** ([v4.7.7](https://github.com/codeigniter4/userguide/releases/tag/v4.7.7), *today*) - CodeIgniter 4 User Guide
+- **[codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4)** ([v4.7.7](https://github.com/codeigniter4/CodeIgniter4/releases/tag/v4.7.7), *today*) - Open Source PHP Framework (originally from EllisLab)
 - **[NexusPHP/assert](https://github.com/NexusPHP/assert)** ([v1.5.3](https://github.com/NexusPHP/assert/releases/tag/v1.5.3), *1 day ago*) - Chainable type-safety assertions library.
 - **[NexusPHP/tachycardia](https://github.com/NexusPHP/tachycardia)** ([v2.5.0](https://github.com/NexusPHP/tachycardia/releases/tag/v2.5.0), *2 days ago*) - :runner: Detects slow running tests in your PHPUnit-driven test suites.
 - **[PHP-CS-Fixer/PHP-CS-Fixer](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer)** ([v3.95.33](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/releases/tag/v3.95.33), *3 days ago*) - A tool to automatically fix PHP Coding Standards issues
@@ -34,21 +36,19 @@ knowledge, I am continuously learning. The rest is history.
 - **[CodeIgniter/phpstan-codeigniter](https://github.com/CodeIgniter/phpstan-codeigniter)** ([v2.4.1](https://github.com/CodeIgniter/phpstan-codeigniter/releases/tag/v2.4.1), *1 week ago*) - CodeIgniter extensions and rules for PHPStan
 - **[codeigniter4/translations](https://github.com/codeigniter4/translations)** ([v4.7.6](https://github.com/codeigniter4/translations/releases/tag/v4.7.6), *2 weeks ago*) - System message translations for CodeIgniter4
 - **[NexusPHP/mcp](https://github.com/NexusPHP/mcp)** ([v1.5.1](https://github.com/NexusPHP/mcp/releases/tag/v1.5.1), *2 weeks ago*) - PHP SDK for the MCP specification
-- **[NexusPHP/carson](https://github.com/NexusPHP/carson)** ([v1.9.0](https://github.com/NexusPHP/carson/releases/tag/v1.9.0), *1 month ago*) - A GitHub App that manages your repository like a butler. Distributed as a GitHub Action.
-- **[codeigniter4/userguide](https://github.com/codeigniter4/userguide)** ([v4.7.6](https://github.com/codeigniter4/userguide/releases/tag/v4.7.6), *1 month ago*) - CodeIgniter 4 User Guide
 
 ### 🔨 My recent Pull Requests
 
+- **[docs: add changelog and upgrade for v4.7.8](https://github.com/codeigniter4/CodeIgniter4/pull/10861)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*today*)
+- **[chore: keep .nojekyll in the user guide repo on release](https://github.com/codeigniter4/CodeIgniter4/pull/10860)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*today*)
+- **[4.7.7 Ready code](https://github.com/codeigniter4/CodeIgniter4/pull/10859)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*today*)
+- **[Prep for 4.7.7 release](https://github.com/codeigniter4/CodeIgniter4/pull/10858)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*today*)
+- **[test: allow more time for the random tests runner test under load](https://github.com/codeigniter4/CodeIgniter4/pull/10857)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*today*)
+- **[test: restore globals after `SecurityCSRFCookieRandomizeTokenTest`](https://github.com/codeigniter4/CodeIgniter4/pull/10856)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*today*)
+- **[test: clear the stat cache before reading the touched session file mtime](https://github.com/codeigniter4/CodeIgniter4/pull/10855)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*today*)
 - **[test: fix random failures in AutoLinkTest from leaked CSP state](https://github.com/codeigniter4/CodeIgniter4/pull/10854)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*today*)
 - **[test: exclude the Router routes fixture from Psalm&#39;s autoload](https://github.com/codeigniter4/CodeIgniter4/pull/10853)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*today*)
 - **[chore: add keywords and support.issues to userguide&#39;s composer.json](https://github.com/codeigniter4/CodeIgniter4/pull/10848)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*1 day ago*)
-- **[chore: update phpstan/phpstan to v2.4 and fix reported errors](https://github.com/codeigniter4/CodeIgniter4/pull/10847)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*2 days ago*)
-- **[chore: update nexusphp/tachycardia to v2.5 and use `TimeLimit` attributes](https://github.com/codeigniter4/CodeIgniter4/pull/10846)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*2 days ago*)
-- **[fix: return own query error from MySQLi error()](https://github.com/codeigniter4/CodeIgniter4/pull/10845)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*2 days ago*)
-- **[refactor: use `preg_replace_callback()` in `auto_link()`](https://github.com/codeigniter4/CodeIgniter4/pull/10844)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*2 days ago*)
-- **[fix: skip invalid attribute names in `safe_mailto()`](https://github.com/codeigniter4/CodeIgniter4/pull/10843)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*2 days ago*)
-- **[fix: escape URL and email in `anchor()`, `anchor_popup()` and `mailto()`](https://github.com/codeigniter4/CodeIgniter4/pull/10842)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*2 days ago*)
-- **[chore: remove `groups` and normalize frequency in dependabot.yml](https://github.com/codeigniter4/CodeIgniter4/pull/10836)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*1 week ago*)
 
 ### 👯 Check out some of my recent followers
 
