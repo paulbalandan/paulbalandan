@@ -39,6 +39,9 @@ knowledge, I am continuously learning. The rest is history.
 
 ### 🔨 My recent Pull Requests
 
+- **[docs: document the default session ID validation behavior](https://github.com/codeigniter4/CodeIgniter4/pull/10865)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*today*)
+- **[refactor: fix the nested file types in FileCollection](https://github.com/codeigniter4/CodeIgniter4/pull/10864)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*today*)
+- **[test: restore globals after the HTTP file tests](https://github.com/codeigniter4/CodeIgniter4/pull/10863)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*today*)
 - **[docs: add changelog and upgrade for v4.7.8](https://github.com/codeigniter4/CodeIgniter4/pull/10861)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*1 day ago*)
 - **[chore: keep .nojekyll in the user guide repo on release](https://github.com/codeigniter4/CodeIgniter4/pull/10860)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*1 day ago*)
 - **[4.7.7 Ready code](https://github.com/codeigniter4/CodeIgniter4/pull/10859)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*1 day ago*)
@@ -46,9 +49,6 @@ knowledge, I am continuously learning. The rest is history.
 - **[test: allow more time for the random tests runner test under load](https://github.com/codeigniter4/CodeIgniter4/pull/10857)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*1 day ago*)
 - **[test: restore globals after `SecurityCSRFCookieRandomizeTokenTest`](https://github.com/codeigniter4/CodeIgniter4/pull/10856)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*1 day ago*)
 - **[test: clear the stat cache before reading the touched session file mtime](https://github.com/codeigniter4/CodeIgniter4/pull/10855)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*1 day ago*)
-- **[test: fix random failures in AutoLinkTest from leaked CSP state](https://github.com/codeigniter4/CodeIgniter4/pull/10854)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*1 day ago*)
-- **[test: exclude the Router routes fixture from Psalm&#39;s autoload](https://github.com/codeigniter4/CodeIgniter4/pull/10853)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*1 day ago*)
-- **[chore: add keywords and support.issues to userguide&#39;s composer.json](https://github.com/codeigniter4/CodeIgniter4/pull/10848)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*2 days ago*)
 
 ### 👯 Check out some of my recent followers
 
