@@ -16,19 +16,19 @@ knowledge, I am continuously learning. The rest is history.
 - **[NexusPHP/tachycardia](https://github.com/NexusPHP/tachycardia)** - :runner: Detects slow running tests in your PHPUnit-driven test suites. (*today*)
 - **[CodeIgniter/phpstan-codeigniter](https://github.com/CodeIgniter/phpstan-codeigniter)** - CodeIgniter extensions and rules for PHPStan (*today*)
 - **[codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4)** - Open Source PHP Framework (originally from EllisLab) (*today*)
-- **[NexusPHP/mcp](https://github.com/NexusPHP/mcp)** - PHP SDK for the MCP specification (*4 days ago*)
-- **[NexusPHP/mcp-core](https://github.com/NexusPHP/mcp-core)** - [READ ONLY] Subtree split of the Nexus MCP SDK: Core (*4 days ago*)
-- **[NexusPHP/mcp-server](https://github.com/NexusPHP/mcp-server)** - [READ ONLY] Subtree split of the Nexus MCP SDK: Server (*4 days ago*)
-- **[codeigniter4/userguide](https://github.com/codeigniter4/userguide)** - CodeIgniter 4 User Guide (*5 days ago*)
-- **[NexusPHP/assert](https://github.com/NexusPHP/assert)** - Chainable type-safety assertions library. (*6 days ago*)
+- **[NexusPHP/mcp](https://github.com/NexusPHP/mcp)** - PHP SDK for the MCP specification (*5 days ago*)
+- **[NexusPHP/mcp-core](https://github.com/NexusPHP/mcp-core)** - [READ ONLY] Subtree split of the Nexus MCP SDK: Core (*5 days ago*)
+- **[NexusPHP/mcp-server](https://github.com/NexusPHP/mcp-server)** - [READ ONLY] Subtree split of the Nexus MCP SDK: Server (*5 days ago*)
+- **[codeigniter4/userguide](https://github.com/codeigniter4/userguide)** - CodeIgniter 4 User Guide (*6 days ago*)
+- **[NexusPHP/assert](https://github.com/NexusPHP/assert)** - Chainable type-safety assertions library. (*1 week ago*)
 - **[codeigniter4/shield](https://github.com/codeigniter4/shield)** - Authentication and Authorization for CodeIgniter 4 (*2 weeks ago*)
 - **[NexusPHP/mcp-extensions](https://github.com/NexusPHP/mcp-extensions)** - [READ ONLY] Subtree split of the Nexus MCP SDK: Extensions (*3 weeks ago*)
 
 ### 🔭 Latest releases I've contributed to
 
-- **[NexusPHP/mcp](https://github.com/NexusPHP/mcp)** ([v1.5.2](https://github.com/NexusPHP/mcp/releases/tag/v1.5.2), *4 days ago*) - PHP SDK for the MCP specification
-- **[codeigniter4/userguide](https://github.com/codeigniter4/userguide)** ([v4.7.7](https://github.com/codeigniter4/userguide/releases/tag/v4.7.7), *6 days ago*) - CodeIgniter 4 User Guide
-- **[codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4)** ([v4.7.7](https://github.com/codeigniter4/CodeIgniter4/releases/tag/v4.7.7), *6 days ago*) - Open Source PHP Framework (originally from EllisLab)
+- **[NexusPHP/mcp](https://github.com/NexusPHP/mcp)** ([v1.5.2](https://github.com/NexusPHP/mcp/releases/tag/v1.5.2), *5 days ago*) - PHP SDK for the MCP specification
+- **[codeigniter4/userguide](https://github.com/codeigniter4/userguide)** ([v4.7.7](https://github.com/codeigniter4/userguide/releases/tag/v4.7.7), *1 week ago*) - CodeIgniter 4 User Guide
+- **[codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4)** ([v4.7.7](https://github.com/codeigniter4/CodeIgniter4/releases/tag/v4.7.7), *1 week ago*) - Open Source PHP Framework (originally from EllisLab)
 - **[NexusPHP/assert](https://github.com/NexusPHP/assert)** ([v1.5.3](https://github.com/NexusPHP/assert/releases/tag/v1.5.3), *1 week ago*) - Chainable type-safety assertions library.
 - **[NexusPHP/tachycardia](https://github.com/NexusPHP/tachycardia)** ([v2.5.0](https://github.com/NexusPHP/tachycardia/releases/tag/v2.5.0), *1 week ago*) - :runner: Detects slow running tests in your PHPUnit-driven test suites.
 - **[PHP-CS-Fixer/PHP-CS-Fixer](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer)** ([v3.95.33](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/releases/tag/v3.95.33), *1 week ago*) - A tool to automatically fix PHP Coding Standards issues
@@ -39,16 +39,16 @@ knowledge, I am continuously learning. The rest is history.
 
 ### 🔨 My recent Pull Requests
 
-- **[refactor: remove deprecated `TimeLegacy` and `Time::instance()`](https://github.com/codeigniter4/CodeIgniter4/pull/10884)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*today*)
-- **[refactor: remove deprecated `Language.invalidMessageFormat` language key](https://github.com/codeigniter4/CodeIgniter4/pull/10883)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*today*)
-- **[refactor: remove deprecated URI rewriting based on `baseURL`](https://github.com/codeigniter4/CodeIgniter4/pull/10882)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*today*)
-- **[test: fix response body leaking from the route attribute `FilterTest`](https://github.com/codeigniter4/CodeIgniter4/pull/10881)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*today*)
-- **[refactor: remove deprecated `setMethod()` in `Request` and `OutgoingRequest`](https://github.com/codeigniter4/CodeIgniter4/pull/10880)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*today*)
-- **[refactor: remove deprecations in `Router`](https://github.com/codeigniter4/CodeIgniter4/pull/10879)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*today*)
-- **[refactor: deprecate `RouterException::forMissingDefaultRoute()`](https://github.com/codeigniter4/CodeIgniter4/pull/10878)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*today*)
-- **[docs: document the default session ID validation behavior](https://github.com/codeigniter4/CodeIgniter4/pull/10865)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*5 days ago*)
-- **[refactor: fix the nested file types in FileCollection](https://github.com/codeigniter4/CodeIgniter4/pull/10864)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*5 days ago*)
-- **[test: restore globals after the HTTP file tests](https://github.com/codeigniter4/CodeIgniter4/pull/10863)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*5 days ago*)
+- **[refactor: remove deprecated `TimeLegacy` and `Time::instance()`](https://github.com/codeigniter4/CodeIgniter4/pull/10884)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*1 day ago*)
+- **[refactor: remove deprecated `Language.invalidMessageFormat` language key](https://github.com/codeigniter4/CodeIgniter4/pull/10883)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*1 day ago*)
+- **[refactor: remove deprecated URI rewriting based on `baseURL`](https://github.com/codeigniter4/CodeIgniter4/pull/10882)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*1 day ago*)
+- **[test: fix response body leaking from the route attribute `FilterTest`](https://github.com/codeigniter4/CodeIgniter4/pull/10881)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*1 day ago*)
+- **[refactor: remove deprecated `setMethod()` in `Request` and `OutgoingRequest`](https://github.com/codeigniter4/CodeIgniter4/pull/10880)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*1 day ago*)
+- **[refactor: remove deprecations in `Router`](https://github.com/codeigniter4/CodeIgniter4/pull/10879)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*1 day ago*)
+- **[refactor: deprecate `RouterException::forMissingDefaultRoute()`](https://github.com/codeigniter4/CodeIgniter4/pull/10878)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*1 day ago*)
+- **[docs: document the default session ID validation behavior](https://github.com/codeigniter4/CodeIgniter4/pull/10865)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*6 days ago*)
+- **[refactor: fix the nested file types in FileCollection](https://github.com/codeigniter4/CodeIgniter4/pull/10864)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*6 days ago*)
+- **[test: restore globals after the HTTP file tests](https://github.com/codeigniter4/CodeIgniter4/pull/10863)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*6 days ago*)
 
 ### 👯 Check out some of my recent followers
 
