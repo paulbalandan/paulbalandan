@@ -39,6 +39,7 @@ knowledge, I am continuously learning. The rest is history.
 
 ### 🔨 My recent Pull Requests
 
+- **[chore: update baseline fixed in Psalm 7.39](https://github.com/codeigniter4/CodeIgniter4/pull/10893)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*today*)
 - **[refactor: remove deprecated `TimeLegacy` and `Time::instance()`](https://github.com/codeigniter4/CodeIgniter4/pull/10884)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*2 days ago*)
 - **[refactor: remove deprecated `Language.invalidMessageFormat` language key](https://github.com/codeigniter4/CodeIgniter4/pull/10883)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*2 days ago*)
 - **[refactor: remove deprecated URI rewriting based on `baseURL`](https://github.com/codeigniter4/CodeIgniter4/pull/10882)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*2 days ago*)
@@ -48,7 +49,6 @@ knowledge, I am continuously learning. The rest is history.
 - **[refactor: deprecate `RouterException::forMissingDefaultRoute()`](https://github.com/codeigniter4/CodeIgniter4/pull/10878)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*2 days ago*)
 - **[docs: document the default session ID validation behavior](https://github.com/codeigniter4/CodeIgniter4/pull/10865)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*1 week ago*)
 - **[refactor: fix the nested file types in FileCollection](https://github.com/codeigniter4/CodeIgniter4/pull/10864)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*1 week ago*)
-- **[test: restore globals after the HTTP file tests](https://github.com/codeigniter4/CodeIgniter4/pull/10863)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*1 week ago*)
 
 ### 👯 Check out some of my recent followers
 
