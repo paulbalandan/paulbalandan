@@ -39,16 +39,16 @@ knowledge, I am continuously learning. The rest is history.
 
 ### 🔨 My recent Pull Requests
 
+- **[refactor!: add missing methods to `ConnectionInterface`](https://github.com/codeigniter4/CodeIgniter4/pull/10919)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*today*)
+- **[chore: remove unnecessary Rector skips](https://github.com/codeigniter4/CodeIgniter4/pull/10918)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*today*)
+- **[refactor: add native types to private methods and properties](https://github.com/codeigniter4/CodeIgniter4/pull/10917)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*today*)
+- **[refactor: deprecate the `mbstring.func_overload` handling in `Email`](https://github.com/codeigniter4/CodeIgniter4/pull/10916)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*today*)
+- **[refactor: mark parameters carrying secrets with `#[\SensitiveParameter]`](https://github.com/codeigniter4/CodeIgniter4/pull/10915)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*today*)
+- **[refactor!: inject a logger into framework classes instead of calling `log_message()`](https://github.com/codeigniter4/CodeIgniter4/pull/10913)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*today*)
+- **[chore: label PRs marked with `!` as breaking changes](https://github.com/codeigniter4/CodeIgniter4/pull/10911)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*today*)
+- **[style: disallow leading backslashes on function calls](https://github.com/codeigniter4/CodeIgniter4/pull/10909)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*today*)
 - **[refactor: inject a `TestLogger` from `CIUnitTestCase` instead of branching in `log_message()`](https://github.com/codeigniter4/CodeIgniter4/pull/10907)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*1 day ago*)
 - **[refactor: remove no-op error suppression](https://github.com/codeigniter4/CodeIgniter4/pull/10906)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*1 day ago*)
-- **[docs: warn that cache storage must be accessible only to trusted parties](https://github.com/codeigniter4/CodeIgniter4/pull/10905)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*1 day ago*)
-- **[refactor: throw the framework `InvalidArgumentException` in `Header` and `Services`](https://github.com/codeigniter4/CodeIgniter4/pull/10904)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*1 day ago*)
-- **[test: add `assertArrayHasKey()` before array key use in 4.8-only tests](https://github.com/codeigniter4/CodeIgniter4/pull/10903)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*1 day ago*)
-- **[chore: thank contributors on merged PRs with Carson](https://github.com/codeigniter4/CodeIgniter4/pull/10900)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*1 day ago*)
-- **[chore: add job timeouts to workflows](https://github.com/codeigniter4/CodeIgniter4/pull/10899)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*1 day ago*)
-- **[test: fix typos in the custom test filter](https://github.com/codeigniter4/CodeIgniter4/pull/10898)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*1 day ago*)
-- **[[automated] update rebuilt distributable](https://github.com/NexusPHP/no-merge-commits/pull/917)** on [NexusPHP/no-merge-commits](https://github.com/NexusPHP/no-merge-commits) (*1 day ago*)
-- **[chore: update baseline fixed in Psalm 7.39](https://github.com/codeigniter4/CodeIgniter4/pull/10893)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*2 days ago*)
 
 ### 👯 Check out some of my recent followers
 
