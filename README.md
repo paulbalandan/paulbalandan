@@ -39,16 +39,16 @@ knowledge, I am continuously learning. The rest is history.
 
 ### 🔨 My recent Pull Requests
 
+- **[test: isolate the `get_filenames()` symlink test from `app/`](https://github.com/codeigniter4/CodeIgniter4/pull/10937)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*today*)
+- **[fix: keep app `DBQuery` listeners between requests in worker mode](https://github.com/codeigniter4/CodeIgniter4/pull/10936)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*today*)
+- **[fix!: stop Debug Toolbar requests from restarting the FrankenPHP worker](https://github.com/codeigniter4/CodeIgniter4/pull/10935)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*today*)
+- **[refactor: add native types to the remaining private methods in `BaseBuilder` and `RouteCollection`](https://github.com/codeigniter4/CodeIgniter4/pull/10934)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*today*)
 - **[chore: remove unnecessary Rector skips on 4.8](https://github.com/codeigniter4/CodeIgniter4/pull/10933)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*today*)
 - **[refactor: add native types to private and final-class constants](https://github.com/codeigniter4/CodeIgniter4/pull/10932)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*today*)
 - **[refactor: mark lock owner tokens and rotated keys with `#[\SensitiveParameter]`](https://github.com/codeigniter4/CodeIgniter4/pull/10931)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*today*)
 - **[refactor: read the environment from the `environment` service in `force_https()`, `old()` and 404 handling](https://github.com/codeigniter4/CodeIgniter4/pull/10930)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*today*)
 - **[refactor: make unreleased 4.8 classes with no extension point `final`](https://github.com/codeigniter4/CodeIgniter4/pull/10929)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*today*)
 - **[fix: order OCI8 column metadata by column position](https://github.com/codeigniter4/CodeIgniter4/pull/10925)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*today*)
-- **[chore: run the Oracle random tests against Oracle](https://github.com/codeigniter4/CodeIgniter4/pull/10924)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*today*)
-- **[chore: give each component its own database in random test runs](https://github.com/codeigniter4/CodeIgniter4/pull/10923)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*today*)
-- **[fix: match event names case-insensitively in `assertEventTriggered()`](https://github.com/codeigniter4/CodeIgniter4/pull/10922)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*today*)
-- **[fix: run listeners of equal priority in registration order](https://github.com/codeigniter4/CodeIgniter4/pull/10921)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*today*)
 
 ### 👯 Check out some of my recent followers
 
