@@ -13,7 +13,7 @@ knowledge, I am continuously learning. The rest is history.
 
 ### 👷 Check out what I'm currently working on
 
-- **[codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4)** - Open Source PHP Framework (originally from EllisLab) (*1 day ago*)
+- **[codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4)** - Open Source PHP Framework (originally from EllisLab) (*today*)
 - **[CodeIgniter/phpstan-codeigniter](https://github.com/CodeIgniter/phpstan-codeigniter)** - CodeIgniter extensions and rules for PHPStan (*4 days ago*)
 - **[NexusPHP/tachycardia](https://github.com/NexusPHP/tachycardia)** - :runner: Detects slow running tests in your PHPUnit-driven test suites. (*4 days ago*)
 - **[NexusPHP/mcp-server](https://github.com/NexusPHP/mcp-server)** - [READ ONLY] Subtree split of the Nexus MCP SDK: Server (*1 week ago*)
@@ -39,16 +39,16 @@ knowledge, I am continuously learning. The rest is history.
 
 ### 🔨 My recent Pull Requests
 
-- **[refactor!: add missing methods to `ConnectionInterface`](https://github.com/codeigniter4/CodeIgniter4/pull/10919)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*1 day ago*)
-- **[chore: remove unnecessary Rector skips](https://github.com/codeigniter4/CodeIgniter4/pull/10918)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*1 day ago*)
-- **[refactor: add native types to private methods and properties](https://github.com/codeigniter4/CodeIgniter4/pull/10917)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*1 day ago*)
-- **[refactor: deprecate the `mbstring.func_overload` handling in `Email`](https://github.com/codeigniter4/CodeIgniter4/pull/10916)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*1 day ago*)
-- **[refactor: mark parameters carrying secrets with `#[\SensitiveParameter]`](https://github.com/codeigniter4/CodeIgniter4/pull/10915)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*1 day ago*)
-- **[refactor!: inject a logger into framework classes instead of calling `log_message()`](https://github.com/codeigniter4/CodeIgniter4/pull/10913)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*1 day ago*)
-- **[chore: label PRs marked with `!` as breaking changes](https://github.com/codeigniter4/CodeIgniter4/pull/10911)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*1 day ago*)
-- **[style: disallow leading backslashes on function calls](https://github.com/codeigniter4/CodeIgniter4/pull/10909)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*1 day ago*)
-- **[refactor: inject a `TestLogger` from `CIUnitTestCase` instead of branching in `log_message()`](https://github.com/codeigniter4/CodeIgniter4/pull/10907)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*2 days ago*)
-- **[refactor: remove no-op error suppression](https://github.com/codeigniter4/CodeIgniter4/pull/10906)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*2 days ago*)
+- **[chore: remove unnecessary Rector skips on 4.8](https://github.com/codeigniter4/CodeIgniter4/pull/10933)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*today*)
+- **[refactor: add native types to private and final-class constants](https://github.com/codeigniter4/CodeIgniter4/pull/10932)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*today*)
+- **[refactor: mark lock owner tokens and rotated keys with `#[\SensitiveParameter]`](https://github.com/codeigniter4/CodeIgniter4/pull/10931)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*today*)
+- **[refactor: read the environment from the `environment` service in `force_https()`, `old()` and 404 handling](https://github.com/codeigniter4/CodeIgniter4/pull/10930)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*today*)
+- **[refactor: make unreleased 4.8 classes with no extension point `final`](https://github.com/codeigniter4/CodeIgniter4/pull/10929)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*today*)
+- **[fix: order OCI8 column metadata by column position](https://github.com/codeigniter4/CodeIgniter4/pull/10925)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*today*)
+- **[chore: run the Oracle random tests against Oracle](https://github.com/codeigniter4/CodeIgniter4/pull/10924)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*today*)
+- **[chore: give each component its own database in random test runs](https://github.com/codeigniter4/CodeIgniter4/pull/10923)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*today*)
+- **[fix: match event names case-insensitively in `assertEventTriggered()`](https://github.com/codeigniter4/CodeIgniter4/pull/10922)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*today*)
+- **[fix: run listeners of equal priority in registration order](https://github.com/codeigniter4/CodeIgniter4/pull/10921)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*today*)
 
 ### 👯 Check out some of my recent followers
 
