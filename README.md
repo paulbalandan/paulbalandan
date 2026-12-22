@@ -39,6 +39,7 @@ knowledge, I am continuously learning. The rest is history.
 
 ### 🔨 My recent Pull Requests
 
+- **[chore: require same version of framework in userguide](https://github.com/codeigniter4/CodeIgniter4/pull/10971)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*today*)
 - **[test: isolate the `get_filenames()` symlink test from `app/`](https://github.com/codeigniter4/CodeIgniter4/pull/10937)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*5 days ago*)
 - **[fix: keep app `DBQuery` listeners between requests in worker mode](https://github.com/codeigniter4/CodeIgniter4/pull/10936)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*5 days ago*)
 - **[fix!: stop Debug Toolbar requests from restarting the FrankenPHP worker](https://github.com/codeigniter4/CodeIgniter4/pull/10935)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*5 days ago*)
@@ -48,7 +49,6 @@ knowledge, I am continuously learning. The rest is history.
 - **[refactor: mark lock owner tokens and rotated keys with `#[\SensitiveParameter]`](https://github.com/codeigniter4/CodeIgniter4/pull/10931)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*5 days ago*)
 - **[refactor: read the environment from the `environment` service in `force_https()`, `old()` and 404 handling](https://github.com/codeigniter4/CodeIgniter4/pull/10930)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*5 days ago*)
 - **[refactor: make unreleased 4.8 classes with no extension point `final`](https://github.com/codeigniter4/CodeIgniter4/pull/10929)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*5 days ago*)
-- **[fix: order OCI8 column metadata by column position](https://github.com/codeigniter4/CodeIgniter4/pull/10925)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*5 days ago*)
 
 ### 👯 Check out some of my recent followers
 
