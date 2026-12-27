@@ -13,23 +13,23 @@ knowledge, I am continuously learning. The rest is history.
 
 ### 👷 Check out what I'm currently working on
 
-- **[codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4)** - Open Source PHP Framework (originally from EllisLab) (*3 days ago*)
+- **[codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4)** - Open Source PHP Framework (originally from EllisLab) (*4 days ago*)
 - **[NexusPHP/mcp](https://github.com/NexusPHP/mcp)** - PHP SDK for the MCP specification (*1 week ago*)
 - **[NexusPHP/mcp-core](https://github.com/NexusPHP/mcp-core)** - [READ ONLY] Subtree split of the Nexus MCP SDK: Core (*1 week ago*)
 - **[NexusPHP/mcp-server](https://github.com/NexusPHP/mcp-server)** - [READ ONLY] Subtree split of the Nexus MCP SDK: Server (*1 week ago*)
 - **[NexusPHP/mcp-client](https://github.com/NexusPHP/mcp-client)** - [READ ONLY] Subtree split of the Nexus MCP SDK: Client (*1 week ago*)
 - **[NexusPHP/mcp-extensions](https://github.com/NexusPHP/mcp-extensions)** - [READ ONLY] Subtree split of the Nexus MCP SDK: Extensions (*1 week ago*)
-- **[NexusPHP/tachycardia](https://github.com/NexusPHP/tachycardia)** - :runner: Detects slow running tests in your PHPUnit-driven test suites. (*1 week ago*)
-- **[CodeIgniter/phpstan-codeigniter](https://github.com/CodeIgniter/phpstan-codeigniter)** - CodeIgniter extensions and rules for PHPStan (*1 week ago*)
+- **[NexusPHP/tachycardia](https://github.com/NexusPHP/tachycardia)** - :runner: Detects slow running tests in your PHPUnit-driven test suites. (*2 weeks ago*)
+- **[CodeIgniter/phpstan-codeigniter](https://github.com/CodeIgniter/phpstan-codeigniter)** - CodeIgniter extensions and rules for PHPStan (*2 weeks ago*)
 - **[codeigniter4/userguide](https://github.com/codeigniter4/userguide)** - CodeIgniter 4 User Guide (*2 weeks ago*)
-- **[NexusPHP/assert](https://github.com/NexusPHP/assert)** - Chainable type-safety assertions library. (*2 weeks ago*)
+- **[NexusPHP/assert](https://github.com/NexusPHP/assert)** - Chainable type-safety assertions library. (*3 weeks ago*)
 
 ### 🔭 Latest releases I've contributed to
 
-- **[infection/infection](https://github.com/infection/infection)** ([0.35.16](https://github.com/infection/infection/releases/tag/0.35.16), *1 week ago*) - PHP Mutation Testing library
+- **[infection/infection](https://github.com/infection/infection)** ([0.35.16](https://github.com/infection/infection/releases/tag/0.35.16), *2 weeks ago*) - PHP Mutation Testing library
 - **[NexusPHP/mcp](https://github.com/NexusPHP/mcp)** ([v1.5.2](https://github.com/NexusPHP/mcp/releases/tag/v1.5.2), *2 weeks ago*) - PHP SDK for the MCP specification
-- **[codeigniter4/userguide](https://github.com/codeigniter4/userguide)** ([v4.7.7](https://github.com/codeigniter4/userguide/releases/tag/v4.7.7), *2 weeks ago*) - CodeIgniter 4 User Guide
-- **[codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4)** ([v4.7.7](https://github.com/codeigniter4/CodeIgniter4/releases/tag/v4.7.7), *2 weeks ago*) - Open Source PHP Framework (originally from EllisLab)
+- **[codeigniter4/userguide](https://github.com/codeigniter4/userguide)** ([v4.7.7](https://github.com/codeigniter4/userguide/releases/tag/v4.7.7), *3 weeks ago*) - CodeIgniter 4 User Guide
+- **[codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4)** ([v4.7.7](https://github.com/codeigniter4/CodeIgniter4/releases/tag/v4.7.7), *3 weeks ago*) - Open Source PHP Framework (originally from EllisLab)
 - **[NexusPHP/assert](https://github.com/NexusPHP/assert)** ([v1.5.3](https://github.com/NexusPHP/assert/releases/tag/v1.5.3), *3 weeks ago*) - Chainable type-safety assertions library.
 - **[NexusPHP/tachycardia](https://github.com/NexusPHP/tachycardia)** ([v2.5.0](https://github.com/NexusPHP/tachycardia/releases/tag/v2.5.0), *3 weeks ago*) - :runner: Detects slow running tests in your PHPUnit-driven test suites.
 - **[PHP-CS-Fixer/PHP-CS-Fixer](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer)** ([v3.95.33](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/releases/tag/v3.95.33), *3 weeks ago*) - A tool to automatically fix PHP Coding Standards issues
@@ -39,7 +39,7 @@ knowledge, I am continuously learning. The rest is history.
 
 ### 🔨 My recent Pull Requests
 
-- **[chore: require same version of framework in userguide](https://github.com/codeigniter4/CodeIgniter4/pull/10971)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*4 days ago*)
+- **[chore: require same version of framework in userguide](https://github.com/codeigniter4/CodeIgniter4/pull/10971)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*5 days ago*)
 - **[test: isolate the `get_filenames()` symlink test from `app/`](https://github.com/codeigniter4/CodeIgniter4/pull/10937)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*1 week ago*)
 - **[fix: keep app `DBQuery` listeners between requests in worker mode](https://github.com/codeigniter4/CodeIgniter4/pull/10936)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*1 week ago*)
 - **[fix!: stop Debug Toolbar requests from restarting the FrankenPHP worker](https://github.com/codeigniter4/CodeIgniter4/pull/10935)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*1 week ago*)
