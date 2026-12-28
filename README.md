@@ -14,11 +14,11 @@ knowledge, I am continuously learning. The rest is history.
 ### 👷 Check out what I'm currently working on
 
 - **[codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4)** - Open Source PHP Framework (originally from EllisLab) (*5 days ago*)
-- **[NexusPHP/mcp](https://github.com/NexusPHP/mcp)** - PHP SDK for the MCP specification (*1 week ago*)
 - **[NexusPHP/mcp-core](https://github.com/NexusPHP/mcp-core)** - [READ ONLY] Subtree split of the Nexus MCP SDK: Core (*1 week ago*)
 - **[NexusPHP/mcp-server](https://github.com/NexusPHP/mcp-server)** - [READ ONLY] Subtree split of the Nexus MCP SDK: Server (*1 week ago*)
 - **[NexusPHP/mcp-client](https://github.com/NexusPHP/mcp-client)** - [READ ONLY] Subtree split of the Nexus MCP SDK: Client (*1 week ago*)
 - **[NexusPHP/mcp-extensions](https://github.com/NexusPHP/mcp-extensions)** - [READ ONLY] Subtree split of the Nexus MCP SDK: Extensions (*1 week ago*)
+- **[NexusPHP/mcp](https://github.com/NexusPHP/mcp)** - PHP SDK for the MCP specification (*1 week ago*)
 - **[NexusPHP/tachycardia](https://github.com/NexusPHP/tachycardia)** - :runner: Detects slow running tests in your PHPUnit-driven test suites. (*2 weeks ago*)
 - **[CodeIgniter/phpstan-codeigniter](https://github.com/CodeIgniter/phpstan-codeigniter)** - CodeIgniter extensions and rules for PHPStan (*2 weeks ago*)
 - **[codeigniter4/userguide](https://github.com/codeigniter4/userguide)** - CodeIgniter 4 User Guide (*3 weeks ago*)
@@ -39,16 +39,16 @@ knowledge, I am continuously learning. The rest is history.
 
 ### 🔨 My recent Pull Requests
 
+- **[chore: remove unnecessary Rector skips on 4.8](https://github.com/codeigniter4/CodeIgniter4/pull/10995)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*today*)
+- **[fix: mask database credentials in `var_dump()` and `print_r()` output](https://github.com/codeigniter4/CodeIgniter4/pull/10993)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*today*)
+- **[fix: stop log records, event records and `skipEvents()` leaking between tests](https://github.com/codeigniter4/CodeIgniter4/pull/10992)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*today*)
+- **[fix: measure `Retry-After` dates from `Time::now()` and lock waits with `hrtime()`](https://github.com/codeigniter4/CodeIgniter4/pull/10991)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*today*)
+- **[fix: honor `Time::setTestNow()` in log, email, upload and generator timestamps](https://github.com/codeigniter4/CodeIgniter4/pull/10990)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*today*)
+- **[refactor: catch `JsonException` in `FileLockStore`](https://github.com/codeigniter4/CodeIgniter4/pull/10989)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*today*)
 - **[chore: require same version of framework in userguide](https://github.com/codeigniter4/CodeIgniter4/pull/10971)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*6 days ago*)
 - **[test: isolate the `get_filenames()` symlink test from `app/`](https://github.com/codeigniter4/CodeIgniter4/pull/10937)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*1 week ago*)
 - **[fix: keep app `DBQuery` listeners between requests in worker mode](https://github.com/codeigniter4/CodeIgniter4/pull/10936)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*1 week ago*)
 - **[fix!: stop Debug Toolbar requests from restarting the FrankenPHP worker](https://github.com/codeigniter4/CodeIgniter4/pull/10935)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*1 week ago*)
-- **[refactor: add native types to the remaining private methods in `BaseBuilder` and `RouteCollection`](https://github.com/codeigniter4/CodeIgniter4/pull/10934)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*1 week ago*)
-- **[chore: remove unnecessary Rector skips on 4.8](https://github.com/codeigniter4/CodeIgniter4/pull/10933)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*1 week ago*)
-- **[refactor: add native types to private and final-class constants](https://github.com/codeigniter4/CodeIgniter4/pull/10932)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*1 week ago*)
-- **[refactor: mark lock owner tokens and rotated keys with `#[\SensitiveParameter]`](https://github.com/codeigniter4/CodeIgniter4/pull/10931)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*1 week ago*)
-- **[refactor: read the environment from the `environment` service in `force_https()`, `old()` and 404 handling](https://github.com/codeigniter4/CodeIgniter4/pull/10930)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*1 week ago*)
-- **[refactor: make unreleased 4.8 classes with no extension point `final`](https://github.com/codeigniter4/CodeIgniter4/pull/10929)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*1 week ago*)
 
 ### 👯 Check out some of my recent followers
 
