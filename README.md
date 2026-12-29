@@ -13,7 +13,7 @@ knowledge, I am continuously learning. The rest is history.
 
 ### 👷 Check out what I'm currently working on
 
-- **[codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4)** - Open Source PHP Framework (originally from EllisLab) (*5 days ago*)
+- **[codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4)** - Open Source PHP Framework (originally from EllisLab) (*today*)
 - **[NexusPHP/mcp-core](https://github.com/NexusPHP/mcp-core)** - [READ ONLY] Subtree split of the Nexus MCP SDK: Core (*1 week ago*)
 - **[NexusPHP/mcp-server](https://github.com/NexusPHP/mcp-server)** - [READ ONLY] Subtree split of the Nexus MCP SDK: Server (*1 week ago*)
 - **[NexusPHP/mcp-client](https://github.com/NexusPHP/mcp-client)** - [READ ONLY] Subtree split of the Nexus MCP SDK: Client (*1 week ago*)
@@ -27,7 +27,7 @@ knowledge, I am continuously learning. The rest is history.
 ### 🔭 Latest releases I've contributed to
 
 - **[infection/infection](https://github.com/infection/infection)** ([0.35.16](https://github.com/infection/infection/releases/tag/0.35.16), *2 weeks ago*) - PHP Mutation Testing library
-- **[NexusPHP/mcp](https://github.com/NexusPHP/mcp)** ([v1.5.2](https://github.com/NexusPHP/mcp/releases/tag/v1.5.2), *2 weeks ago*) - PHP SDK for the MCP specification
+- **[NexusPHP/mcp](https://github.com/NexusPHP/mcp)** ([v1.5.2](https://github.com/NexusPHP/mcp/releases/tag/v1.5.2), *3 weeks ago*) - PHP SDK for the MCP specification
 - **[codeigniter4/userguide](https://github.com/codeigniter4/userguide)** ([v4.7.7](https://github.com/codeigniter4/userguide/releases/tag/v4.7.7), *3 weeks ago*) - CodeIgniter 4 User Guide
 - **[codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4)** ([v4.7.7](https://github.com/codeigniter4/CodeIgniter4/releases/tag/v4.7.7), *3 weeks ago*) - Open Source PHP Framework (originally from EllisLab)
 - **[NexusPHP/assert](https://github.com/NexusPHP/assert)** ([v1.5.3](https://github.com/NexusPHP/assert/releases/tag/v1.5.3), *3 weeks ago*) - Chainable type-safety assertions library.
@@ -39,13 +39,13 @@ knowledge, I am continuously learning. The rest is history.
 
 ### 🔨 My recent Pull Requests
 
-- **[chore: remove unnecessary Rector skips on 4.8](https://github.com/codeigniter4/CodeIgniter4/pull/10995)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*today*)
-- **[fix: mask database credentials in `var_dump()` and `print_r()` output](https://github.com/codeigniter4/CodeIgniter4/pull/10993)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*today*)
-- **[fix: stop log records, event records and `skipEvents()` leaking between tests](https://github.com/codeigniter4/CodeIgniter4/pull/10992)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*today*)
-- **[fix: measure `Retry-After` dates from `Time::now()` and lock waits with `hrtime()`](https://github.com/codeigniter4/CodeIgniter4/pull/10991)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*today*)
-- **[fix: honor `Time::setTestNow()` in log, email, upload and generator timestamps](https://github.com/codeigniter4/CodeIgniter4/pull/10990)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*today*)
-- **[refactor: catch `JsonException` in `FileLockStore`](https://github.com/codeigniter4/CodeIgniter4/pull/10989)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*today*)
-- **[chore: require same version of framework in userguide](https://github.com/codeigniter4/CodeIgniter4/pull/10971)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*6 days ago*)
+- **[chore: remove unnecessary Rector skips on 4.8](https://github.com/codeigniter4/CodeIgniter4/pull/10995)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*1 day ago*)
+- **[fix: mask database credentials in `var_dump()` and `print_r()` output](https://github.com/codeigniter4/CodeIgniter4/pull/10993)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*1 day ago*)
+- **[fix: stop log records, event records and `skipEvents()` leaking between tests](https://github.com/codeigniter4/CodeIgniter4/pull/10992)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*1 day ago*)
+- **[fix: measure `Retry-After` dates from `Time::now()` and lock waits with `hrtime()`](https://github.com/codeigniter4/CodeIgniter4/pull/10991)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*1 day ago*)
+- **[fix: honor `Time::setTestNow()` in log, email, upload and generator timestamps](https://github.com/codeigniter4/CodeIgniter4/pull/10990)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*1 day ago*)
+- **[refactor: catch `JsonException` in `FileLockStore`](https://github.com/codeigniter4/CodeIgniter4/pull/10989)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*1 day ago*)
+- **[chore: require same version of framework in userguide](https://github.com/codeigniter4/CodeIgniter4/pull/10971)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*1 week ago*)
 - **[test: isolate the `get_filenames()` symlink test from `app/`](https://github.com/codeigniter4/CodeIgniter4/pull/10937)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*1 week ago*)
 - **[fix: keep app `DBQuery` listeners between requests in worker mode](https://github.com/codeigniter4/CodeIgniter4/pull/10936)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*1 week ago*)
 - **[fix!: stop Debug Toolbar requests from restarting the FrankenPHP worker](https://github.com/codeigniter4/CodeIgniter4/pull/10935)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*1 week ago*)
