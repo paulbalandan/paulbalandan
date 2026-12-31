@@ -14,18 +14,19 @@ knowledge, I am continuously learning. The rest is history.
 ### 👷 Check out what I'm currently working on
 
 - **[NexusPHP/mcp](https://github.com/NexusPHP/mcp)** - PHP SDK for the MCP specification (*today*)
-- **[codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4)** - Open Source PHP Framework (originally from EllisLab) (*1 day ago*)
+- **[codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4)** - Open Source PHP Framework (originally from EllisLab) (*today*)
+- **[NexusPHP/carson](https://github.com/NexusPHP/carson)** - A GitHub App that manages your repository like a butler. Distributed as a GitHub Action. (*today*)
 - **[NexusPHP/mcp-core](https://github.com/NexusPHP/mcp-core)** - [READ ONLY] Subtree split of the Nexus MCP SDK: Core (*1 week ago*)
 - **[NexusPHP/mcp-server](https://github.com/NexusPHP/mcp-server)** - [READ ONLY] Subtree split of the Nexus MCP SDK: Server (*1 week ago*)
-- **[NexusPHP/mcp-extensions](https://github.com/NexusPHP/mcp-extensions)** - [READ ONLY] Subtree split of the Nexus MCP SDK: Extensions (*1 week ago*)
 - **[NexusPHP/mcp-client](https://github.com/NexusPHP/mcp-client)** - [READ ONLY] Subtree split of the Nexus MCP SDK: Client (*1 week ago*)
+- **[NexusPHP/mcp-extensions](https://github.com/NexusPHP/mcp-extensions)** - [READ ONLY] Subtree split of the Nexus MCP SDK: Extensions (*1 week ago*)
 - **[NexusPHP/tachycardia](https://github.com/NexusPHP/tachycardia)** - :runner: Detects slow running tests in your PHPUnit-driven test suites. (*2 weeks ago*)
 - **[CodeIgniter/phpstan-codeigniter](https://github.com/CodeIgniter/phpstan-codeigniter)** - CodeIgniter extensions and rules for PHPStan (*2 weeks ago*)
 - **[codeigniter4/userguide](https://github.com/codeigniter4/userguide)** - CodeIgniter 4 User Guide (*3 weeks ago*)
-- **[NexusPHP/assert](https://github.com/NexusPHP/assert)** - Chainable type-safety assertions library. (*3 weeks ago*)
 
 ### 🔭 Latest releases I've contributed to
 
+- **[NexusPHP/carson](https://github.com/NexusPHP/carson)** ([v1.9.1](https://github.com/NexusPHP/carson/releases/tag/v1.9.1), *today*) - A GitHub App that manages your repository like a butler. Distributed as a GitHub Action.
 - **[infection/infection](https://github.com/infection/infection)** ([0.35.16](https://github.com/infection/infection/releases/tag/0.35.16), *2 weeks ago*) - PHP Mutation Testing library
 - **[NexusPHP/mcp](https://github.com/NexusPHP/mcp)** ([v1.5.2](https://github.com/NexusPHP/mcp/releases/tag/v1.5.2), *3 weeks ago*) - PHP SDK for the MCP specification
 - **[codeigniter4/userguide](https://github.com/codeigniter4/userguide)** ([v4.7.7](https://github.com/codeigniter4/userguide/releases/tag/v4.7.7), *3 weeks ago*) - CodeIgniter 4 User Guide
@@ -35,20 +36,19 @@ knowledge, I am continuously learning. The rest is history.
 - **[PHP-CS-Fixer/PHP-CS-Fixer](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer)** ([v3.95.33](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/releases/tag/v3.95.33), *4 weeks ago*) - A tool to automatically fix PHP Coding Standards issues
 - **[codeigniter4/shield](https://github.com/codeigniter4/shield)** ([v1.5.0](https://github.com/codeigniter4/shield/releases/tag/v1.5.0), *1 month ago*) - Authentication and Authorization for CodeIgniter 4
 - **[CodeIgniter/phpstan-codeigniter](https://github.com/CodeIgniter/phpstan-codeigniter)** ([v2.4.1](https://github.com/CodeIgniter/phpstan-codeigniter/releases/tag/v2.4.1), *1 month ago*) - CodeIgniter extensions and rules for PHPStan
-- **[codeigniter4/translations](https://github.com/codeigniter4/translations)** ([v4.7.6](https://github.com/codeigniter4/translations/releases/tag/v4.7.6), *1 month ago*) - System message translations for CodeIgniter4
 
 ### 🔨 My recent Pull Requests
 
+- **[docs: correct how the migration commands handle database groups and rollbacks](https://github.com/codeigniter4/CodeIgniter4/pull/11022)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*today*)
+- **[fix: exit with an error status when a migration command fails](https://github.com/codeigniter4/CodeIgniter4/pull/11021)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*today*)
+- **[fix: handle object `$attributes` in `img()`](https://github.com/codeigniter4/CodeIgniter4/pull/11020)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*today*)
 - **[fix: render an empty value when `form_hidden()` receives null](https://github.com/codeigniter4/CodeIgniter4/pull/11015)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*1 day ago*)
 - **[refactor: add native types to global functions where no working call changes](https://github.com/codeigniter4/CodeIgniter4/pull/11014)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*1 day ago*)
 - **[refactor: parenthesize the nested conditions in the return type of `service()`](https://github.com/codeigniter4/CodeIgniter4/pull/11013)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*1 day ago*)
 - **[fix: keep signals blocked until the outermost critical section ends](https://github.com/codeigniter4/CodeIgniter4/pull/11012)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*1 day ago*)
 - **[fix: keep the instant when converting a time in the repeated daylight saving hour](https://github.com/codeigniter4/CodeIgniter4/pull/11011)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*1 day ago*)
-- **[fix: exclude soft-deleted rows from `chunk()` by default](https://github.com/codeigniter4/CodeIgniter4/pull/11010)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*1 day ago*)
+- **[fix!: apply the soft delete scope consistently when chunking](https://github.com/codeigniter4/CodeIgniter4/pull/11010)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*1 day ago*)
 - **[fix: roll back the outermost transaction when a nested one fails in non-strict mode](https://github.com/codeigniter4/CodeIgniter4/pull/11009)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*1 day ago*)
-- **[[automated] update rebuilt distributable](https://github.com/NexusPHP/no-merge-commits/pull/923)** on [NexusPHP/no-merge-commits](https://github.com/NexusPHP/no-merge-commits) (*2 days ago*)
-- **[chore: remove unnecessary Rector skips on 4.8](https://github.com/codeigniter4/CodeIgniter4/pull/10995)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*3 days ago*)
-- **[fix: mask database credentials in `var_dump()` and `print_r()` output](https://github.com/codeigniter4/CodeIgniter4/pull/10993)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*3 days ago*)
 
 ### 👯 Check out some of my recent followers
 
