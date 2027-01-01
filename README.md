@@ -26,6 +26,7 @@ knowledge, I am continuously learning. The rest is history.
 
 ### 🔭 Latest releases I've contributed to
 
+- **[PHP-CS-Fixer/PHP-CS-Fixer](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer)** ([v3.96.0](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/releases/tag/v3.96.0), *today*) - A tool to automatically fix PHP Coding Standards issues
 - **[NexusPHP/carson](https://github.com/NexusPHP/carson)** ([v1.9.1](https://github.com/NexusPHP/carson/releases/tag/v1.9.1), *1 day ago*) - A GitHub App that manages your repository like a butler. Distributed as a GitHub Action.
 - **[infection/infection](https://github.com/infection/infection)** ([0.35.16](https://github.com/infection/infection/releases/tag/0.35.16), *2 weeks ago*) - PHP Mutation Testing library
 - **[NexusPHP/mcp](https://github.com/NexusPHP/mcp)** ([v1.5.2](https://github.com/NexusPHP/mcp/releases/tag/v1.5.2), *3 weeks ago*) - PHP SDK for the MCP specification
@@ -33,12 +34,12 @@ knowledge, I am continuously learning. The rest is history.
 - **[codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4)** ([v4.7.7](https://github.com/codeigniter4/CodeIgniter4/releases/tag/v4.7.7), *3 weeks ago*) - Open Source PHP Framework (originally from EllisLab)
 - **[NexusPHP/assert](https://github.com/NexusPHP/assert)** ([v1.5.3](https://github.com/NexusPHP/assert/releases/tag/v1.5.3), *3 weeks ago*) - Chainable type-safety assertions library.
 - **[NexusPHP/tachycardia](https://github.com/NexusPHP/tachycardia)** ([v2.5.0](https://github.com/NexusPHP/tachycardia/releases/tag/v2.5.0), *4 weeks ago*) - :runner: Detects slow running tests in your PHPUnit-driven test suites.
-- **[PHP-CS-Fixer/PHP-CS-Fixer](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer)** ([v3.95.33](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/releases/tag/v3.95.33), *4 weeks ago*) - A tool to automatically fix PHP Coding Standards issues
 - **[codeigniter4/shield](https://github.com/codeigniter4/shield)** ([v1.5.0](https://github.com/codeigniter4/shield/releases/tag/v1.5.0), *1 month ago*) - Authentication and Authorization for CodeIgniter 4
 - **[CodeIgniter/phpstan-codeigniter](https://github.com/CodeIgniter/phpstan-codeigniter)** ([v2.4.1](https://github.com/CodeIgniter/phpstan-codeigniter/releases/tag/v2.4.1), *1 month ago*) - CodeIgniter extensions and rules for PHPStan
 
 ### 🔨 My recent Pull Requests
 
+- **[fix: skip non-public object properties in `stringify_attributes()`](https://github.com/codeigniter4/CodeIgniter4/pull/11028)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*today*)
 - **[docs: correct how the migration commands handle database groups and rollbacks](https://github.com/codeigniter4/CodeIgniter4/pull/11022)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*1 day ago*)
 - **[fix: exit with an error status when a migration command fails](https://github.com/codeigniter4/CodeIgniter4/pull/11021)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*1 day ago*)
 - **[fix: handle object `$attributes` in `img()`](https://github.com/codeigniter4/CodeIgniter4/pull/11020)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*1 day ago*)
@@ -48,7 +49,6 @@ knowledge, I am continuously learning. The rest is history.
 - **[fix: keep signals blocked until the outermost critical section ends](https://github.com/codeigniter4/CodeIgniter4/pull/11012)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*2 days ago*)
 - **[fix: keep the instant when converting a time in the repeated daylight saving hour](https://github.com/codeigniter4/CodeIgniter4/pull/11011)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*2 days ago*)
 - **[fix!: apply the soft delete scope consistently when chunking](https://github.com/codeigniter4/CodeIgniter4/pull/11010)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*2 days ago*)
-- **[fix: roll back the outermost transaction when a nested one fails in non-strict mode](https://github.com/codeigniter4/CodeIgniter4/pull/11009)** on [codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4) (*2 days ago*)
 
 ### 👯 Check out some of my recent followers
 
