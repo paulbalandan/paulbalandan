@@ -26,7 +26,7 @@ knowledge, I am continuously learning. The rest is history.
 
 ### 🔭 Latest releases I've contributed to
 
-- **[PHP-CS-Fixer/PHP-CS-Fixer](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer)** ([v3.96.2](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/releases/tag/v3.96.2), *1 day ago*) - A tool to automatically fix PHP Coding Standards issues
+- **[PHP-CS-Fixer/PHP-CS-Fixer](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer)** ([v3.96.3](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/releases/tag/v3.96.3), *today*) - A tool to automatically fix PHP Coding Standards issues
 - **[NexusPHP/carson](https://github.com/NexusPHP/carson)** ([v1.9.1](https://github.com/NexusPHP/carson/releases/tag/v1.9.1), *2 days ago*) - A GitHub App that manages your repository like a butler. Distributed as a GitHub Action.
 - **[infection/infection](https://github.com/infection/infection)** ([0.35.16](https://github.com/infection/infection/releases/tag/0.35.16), *2 weeks ago*) - PHP Mutation Testing library
 - **[NexusPHP/mcp](https://github.com/NexusPHP/mcp)** ([v1.5.2](https://github.com/NexusPHP/mcp/releases/tag/v1.5.2), *3 weeks ago*) - PHP SDK for the MCP specification
